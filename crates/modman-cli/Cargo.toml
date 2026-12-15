@@ -1,0 +1,13 @@
+[package]
+name = "modman-cli"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "ferrum"
+path = "src/main.rs"
+
+[dependencies]
+modman-core.workspace = true
+anyhow.workspace = true
+clap.workspace = true

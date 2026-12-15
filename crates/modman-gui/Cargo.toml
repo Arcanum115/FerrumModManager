@@ -1,0 +1,16 @@
+[package]
+name = "modman-gui"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "FerrumModManager"
+path = "src/main.rs"
+
+[dependencies]
+modman-core.workspace = true
+anyhow.workspace = true
+eframe.workspace = true
+egui_extras.workspace = true
+image.workspace = true
+rfd.workspace = true
