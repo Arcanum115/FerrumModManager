@@ -2,6 +2,7 @@
 name = "modman-core"
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 description = "Core engine of Ferrum Mod Manager: packages, install/backup/restore, presets, repositories"
 
 [dependencies]

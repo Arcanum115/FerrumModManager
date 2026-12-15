@@ -8,7 +8,7 @@ It is modelled on [Open Mod Manager](https://github.com/iquercorb/OpenModMan) an
 
 ## AI-assisted development
 
-This project was written with substantial help from an AI coding assistant (Anthropic's Claude), working under the direction of the project owner, who reviewed and tested the results. The code is covered by automated tests of the install, backup and restore engine, but it has not had an independent security or code review. It is provided "as is", without warranty of any kind. Use it at your own risk.
+This project was written with substantial help from an AI coding assistant (Anthropic's Claude), working under the direction of the project owner, who reviewed and tested the results. The code is covered by automated tests of the install, backup and restore engine, but it has not had an independent security or code review. It is provided "as is", without warranty of any kind (see the [license](LICENSE)). Use it at your own risk.
 
 ## Download and install
 
@@ -131,3 +131,7 @@ App settings are saved in `%APPDATA%\FerrumModManager\settings.json`.
 - OMM's XML repository format. Repositories use the JSON format above.
 - `.7z`/`.rar` packages. Re-pack them as zip with the package builder.
 - Plugin load order for Bethesda games. Installing a plugin puts its files in place; turn it on in the game's launcher or your load-order tool.
+
+## License
+
+Ferrum Mod Manager is released under the [MIT License](LICENSE).

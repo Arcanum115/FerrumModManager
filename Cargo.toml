@@ -5,6 +5,7 @@ members = ["crates/modman-core", "crates/modman-cli", "crates/modman-gui"]
 [workspace.package]
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
 
 [workspace.dependencies]
 modman-core = { path = "crates/modman-core" }
