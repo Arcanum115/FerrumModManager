@@ -4,7 +4,7 @@ Ferrum Mod Manager is a Windows mod manager written in Rust (ferrum is Latin for
 
 It is modelled on [Open Mod Manager](https://github.com/iquercorb/OpenModMan) and reads its packages, and it is built for games with very large mod files. It works with **any game**. Built-in profiles find these games automatically and explain where each kind of mod goes: DCS World, Fallout 3, Fallout: New Vegas, Fallout 4, Skyrim Special Edition, Oblivion, Cyberpunk 2077, Stardew Valley and Baldur's Gate 3.
 
-> **Beta software.** Ferrum Mod Manager is new and still being tested. Back up anything important (for example your saves) before you use it on a game you care about, and please report problems in [Issues](../../issues).
+> **Tip:** back up anything important (for example your saves) before modding a game. Please report problems or ideas in [Issues](../../issues).
 
 ## AI-assisted development
 

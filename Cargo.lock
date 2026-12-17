@@ -2096,7 +2096,7 @@ dependencies = [
 
 [[package]]
 name = "modman-cli"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "anyhow",
  "clap",
@@ -2106,7 +2106,7 @@ dependencies = [
 
 [[package]]
 name = "modman-core"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "anyhow",
  "rayon",
@@ -2120,7 +2120,7 @@ dependencies = [
 
 [[package]]
 name = "modman-gui"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "anyhow",
  "eframe",
